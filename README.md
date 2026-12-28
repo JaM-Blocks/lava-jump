@@ -1,2 +1,8 @@
-# lava-jump
-JaM Blocks · Lava Jump
+# Лавовый прыжок
+
+Play through 15 levels. Move with A/D or the arrow keys and jump with Space. On touchscreens use the arrow and jump buttons.
+
+Static browser game. Open dist/index.html or run
+`python3 -m http.server 8000 --directory dist` and visit http://localhost:8000.
+Use the controls shown in the game. Run `node tests/files.mjs` to verify the release.
+Netlify publishes dist/ from main without a build command.
