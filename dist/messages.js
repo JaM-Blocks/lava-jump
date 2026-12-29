@@ -1,0 +1,56 @@
+// English and Russian display strings, including reusable score fragments.
+GameUI.setup([
+  ["Lava Jump", "Лавовый прыжок"],
+  ["LAVA JUMP", "ЛАВОВЫЙ ПРЫЖОК"],
+  ["Sound", "Звук"],
+  ["Menu", "Меню"],
+  ["Left", "Влево"],
+  ["Right", "Вправо"],
+  ["Space to jump", "Пробел — прыжок"],
+  ["JUMP", "ПРЫЖОК"],
+  ["First Steps", "Первые шаги"],
+  ["Rainbow Bridge", "Радужный мост"],
+  ["Giant Steps", "Высокие ступеньки"],
+  ["Living Islands", "Живые островки"],
+  ["Neon Canyon", "Неоновый каньон"],
+  ["Springs", "Пружинки"],
+  ["Spinners", "Вертушки"],
+  ["Vanishing Cubes", "Исчезающие кубы"],
+  ["Volcano", "Вулкан"],
+  ["Wild Platforms", "Бешеные платформы"],
+  ["Laser Maze", "Лазерный лабиринт"],
+  ["Fire Swings", "Огненные качели"],
+  ["Volcano Tower", "Башня вулкана"],
+  ["The Last Test", "Последнее испытание"],
+  ["Crown of Lava", "Корона лавы"],
+  ["Level", "Уровень"],
+  ["LAVA", "ЛАВОВЫЙ"],
+  ["Leap over lava, time your jumps and reach the finish. Beat 15 levels that get harder as you go", "Перепрыгивай через лаву, лови ритм платформ и доберись до финиша. Впереди 15 всё более сложных уровней"],
+  ["PLAY", "ИГРАТЬ"],
+  ["Choose level", "Выбрать уровень"],
+  ["Levels", "Уровни"],
+  ["Win to unlock new courses", "Побеждай, чтобы открывать новые трассы"],
+  ["Back", "Назад"],
+  ["You are the champion", "Ты чемпион"],
+  ["Level complete", "Уровень пройден"],
+  ["Falls", "Падений"],
+  ["Play again", "Играть снова"],
+  ["Next level", "Следующий уровень"],
+  ["All levels", "Все уровни"],
+  ["Oops! Try again", "Упс! Ещё попытка"],
+  ["Checkpoint", "Контрольная точка"],
+  ["FINISH", "ФИНИШ"],
+  ["SAVE", "ТОЧКА"],
+  ["Paused", "Пауза"],
+  ["Resume", "Продолжить"],
+  ["Restart level", "Начать уровень заново"]
+], {
+  "guide": [
+    "Jump across the lava to the finish.",
+    "Прыгай по платформам через лаву к финишу."
+  ],
+  "prompts": [
+    "#panel>h1,#panel>p",
+    "#toast[style*=\"opacity: 1\"]"
+  ]
+});
